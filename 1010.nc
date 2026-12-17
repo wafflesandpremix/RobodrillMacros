@@ -1,6 +1,6 @@
 %
 O1010
-(Automatic Length/Dia)
+(Automatic Length/Dia MDI)
 
 G90 G94 G17 G49 G40 G80
 G20

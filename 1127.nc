@@ -5,7 +5,7 @@ O1127 (Set Sequential)
 (#601 = ending tool number)
 (#603 = max tool number) 
 
-#603 = 14. (max tool number for this machine, will skip)
+#603 = 21. (max tool number for this machine, will skip)
 
 N100  
 G49
