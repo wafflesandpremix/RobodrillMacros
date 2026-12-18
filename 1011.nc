@@ -8,6 +8,7 @@ G53 G00 Z0.
 
 
 #600 = ? (T# youre loading)
+#601 = ? (diameter of tool in inches)
 
 M98 P1126 (positions tool pocket for loading)
 
